@@ -11,9 +11,9 @@ versions, such as 1.12.2 or even 1.7.10, all with the same API.
 This Wiki is meant as a general overview of the API and provides some guidelines on how to implement your own Fermion
 Launch Plugin (which is the term used for coremods).
 
-Before starting, you should check out the [[guidelines|API-Guidelines]], that will describe you some of the limitations
-of what you are able to do so that you will not break the delicate balance between the launcher and the modding
-environment.
+Before starting, you should check out the [[guidelines and conventions|API-Guidelines-and-Conventions]], that will
+describe you some of the limitations of what you are able to do so that you will not break the delicate balance between
+the launcher and the modding environment.
 
 Next up, refer to the [[Getting Started|Getting-Started]] section, which will outline how to properly setup a
 Fermion-enabled project.

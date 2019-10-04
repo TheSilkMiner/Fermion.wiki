@@ -15,7 +15,7 @@ The Fermion Prefab Collection
 - [[What is it|The-Fermion-Prefab-Collection]]
 - [[Basic Launch Plugin|Basic-Launch-Plugin]]
 - [[Basic Transformer|Basic-Transformer]]
-- [[Runtime ATs|Runtime-Access-Transformers|]]
+- [[Runtime ATs|Runtime-Access-Transformers]]
 - [[Target Method Transformers|Target-Method-Transformers]]
 
 Advanced Topics
@@ -23,7 +23,7 @@ Advanced Topics
 
 - [[Configurable Transformers|Configurable-Transformers]]
 - [[Environment Checking|Environment-Checking]]
-- [[Name Mapping|Method-And-Field-Name-Mapping]]
+- [[Name Mapping|Method-and-Field-Name-Mapping]]
 - [[Fermion Companion|Fermion-Companion]]
 
 Other Resources
